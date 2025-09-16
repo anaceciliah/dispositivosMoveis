@@ -1,0 +1,7 @@
+{
+  "name": "meusGastos",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
